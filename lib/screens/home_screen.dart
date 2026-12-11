@@ -22,7 +22,7 @@ class _HomeScreenState extends State<HomeScreen> {
     'FBai',
     'Notifications',
     'Messages',
-    'Profile',
+    'Albert Adres',
   ];
 
   @override
