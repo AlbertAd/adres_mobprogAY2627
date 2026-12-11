@@ -20,7 +20,7 @@ class ProfileController extends ChangeNotifier {
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
 
-  static const profileName = 'Cyrus Robles';
+  static const profileName = 'Albert Adres';
   static const followers = 1248;
   static const following = 362;
 
