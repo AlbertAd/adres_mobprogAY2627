@@ -9,7 +9,7 @@ class NotificationScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final notifications = <CustomInfo>[
       const CustomInfo(
-        name: 'Cyrus',
+        name: 'Albert Adres',
         description: 'Liked your latest post',
         avatarPath: 'assets/images/Cyrus.jpg',
       ),
@@ -34,7 +34,7 @@ class NotificationScreen extends StatelessWidget {
         avatarPath: 'assets/images/NU.jpg',
       ),
       const CustomInfo(
-        name: 'Cyrus',
+        name: 'Albert Adres',
         description: 'Mentioned you in a comment',
         avatarPath: 'assets/images/Cyrus.jpg',
       ),
@@ -59,7 +59,7 @@ class NotificationScreen extends StatelessWidget {
         avatarPath: 'assets/images/Hemsworth.jpg',
       ),
       const CustomInfo(
-        name: 'Cyrus',
+        name: 'Albert Adres',
         description: 'Replied to your comment',
         avatarPath: 'assets/images/Cyrus.jpg',
       ),
@@ -79,7 +79,7 @@ class NotificationScreen extends StatelessWidget {
         avatarPath: 'assets/images/evans.jpg',
       ),
       const CustomInfo(
-        name: 'Cyrus',
+        name: 'Albert Adres',
         description: 'Shared a memory from last year',
         avatarPath: 'assets/images/Cyrus.jpg',
       ),

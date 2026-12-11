@@ -8,7 +8,7 @@ class NewsFeedScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final posts = <PostCard>[
       const PostCard(
-        userName: 'Cyrus',
+        userName: 'Albert Adres',
         avatarPath: 'assets/images/Cyrus.jpg',
         postContent: 'A productive start to the week!',
         numOfLikes: 100,
@@ -76,7 +76,7 @@ class NewsFeedScreen extends StatelessWidget {
         date: 'November 24, 2026',
       ),
       const PostCard(
-        userName: 'Cyrus',
+        userName: 'Albert Adres',
         avatarPath: 'assets/images/Cyrus.jpg',
         postContent:
             'Good UI starts with clear structure and reusable widgets.',
