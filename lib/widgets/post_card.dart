@@ -112,9 +112,6 @@ class PostCard extends StatelessWidget {
             ),
             Row(
               children: [
-                _buildAvatar(
-                    radius: 12, fallbackAsset: 'assets/images/robert.jpg'),
-                SizedBox(width: ScreenUtil().setWidth(10)),
                 Expanded(
                   child: Container(
                     height: ScreenUtil().setHeight(25),
@@ -133,13 +130,6 @@ class PostCard extends StatelessWidget {
                   ),
                 ),
               ],
-            ),
-            SizedBox(height: ScreenUtil().setHeight(10)),
-            const CustomText(
-              text: 'View comments',
-              fontSize: 12,
-              fontWeight: FontWeight.bold,
-              color: Colors.black,
             ),
           ],
         ),
