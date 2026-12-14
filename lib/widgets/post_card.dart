@@ -136,6 +136,13 @@ class PostCard extends StatelessWidget {
                 ),
               ],
             ),
+            SizedBox(height: ScreenUtil().setHeight(10)),
+            const CustomText(
+              text: 'View comments',
+              fontSize: 12,
+              fontWeight: FontWeight.bold,
+              color: Colors.black,
+            ),
           ],
         ),
       ),
