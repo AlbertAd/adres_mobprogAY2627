@@ -1,6 +1,6 @@
 {
-    "name": "libaton_mobprog",
-    "short_name": "libaton_mobprog",
+    "name": "adres_mobprog",
+    "short_name": "adres_mobprog",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
