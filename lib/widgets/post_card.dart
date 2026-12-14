@@ -112,6 +112,11 @@ class PostCard extends StatelessWidget {
             ),
             Row(
               children: [
+                _buildAvatar(
+                  radius: 12,
+                  fallbackAsset: 'assets/images/Cyrus.jpg',
+                ),
+                SizedBox(width: ScreenUtil().setWidth(10)),
                 Expanded(
                   child: Container(
                     height: ScreenUtil().setHeight(25),
