@@ -30,7 +30,7 @@ The palette was centralized in `constants.dart`, so changing primary, secondary,
 
 1. Added a reusable `ProfileScreen` and customized the profile name to **Albert Adres**.
 2. Updated the news feed and notification displays to support both asset and network images, with a person or image placeholder when values are empty or fail to load.
-3. Customized the profile totals to **1,248 followers** and **362 following**.
+3. Customized the profile totals to **999,999 followers** and **500,888 following**.
 4. Renamed the reusable feed card to `PostCard` and reused it for both the news feed and profile post tab.
 5. Added an About tab with profile details and a Photos tab using `GridView.builder`.
 6. Added a reusable `CustomButton` widget for Follow and Message actions.

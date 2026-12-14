@@ -21,8 +21,8 @@ class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
 
   static const profileName = 'Albert Adres';
-  static const followers = 1248;
-  static const following = 362;
+  static const followers = '999,999';
+  static const following = '500,888';
 
   @override
   Widget build(BuildContext context) {
@@ -84,7 +84,7 @@ class ProfileScreen extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             const CustomText(
-                text: '$followers',
+                text: followers,
                 fontSize: 13,
                 color: Colors.black,
                 fontWeight: FontWeight.bold),
@@ -92,7 +92,7 @@ class ProfileScreen extends StatelessWidget {
                 text: ' Followers', fontSize: 13, color: Colors.grey),
             SizedBox(width: ScreenUtil().setWidth(14)),
             const CustomText(
-                text: '$following',
+                text: following,
                 fontSize: 13,
                 color: Colors.black,
                 fontWeight: FontWeight.bold),
@@ -205,11 +205,11 @@ class ProfileScreen extends StatelessWidget {
                 fontWeight: FontWeight.bold,
               ),
               SizedBox(height: ScreenUtil().setHeight(12)),
-              _aboutRow(Icons.work_outline, 'Mobile Programming Student'),
+              _aboutRow(Icons.work_outline, 'Information Technology Student'),
               _aboutRow(Icons.school_outlined, 'National University'),
               _aboutRow(Icons.location_on_outlined, 'Philippines'),
               _aboutRow(Icons.favorite_outline,
-                  'Flutter, coding, fitness, and technology'),
+                  'Flutter, coding, billiard, and technology'),
               SizedBox(height: ScreenUtil().setHeight(8)),
               const CustomText(
                 text:
@@ -246,15 +246,15 @@ class ProfileScreen extends StatelessWidget {
 
   Widget _buildPhotos() {
     const photos = [
-      'assets/images/Cyrus.jpg',
-      'assets/images/Training.jpg',
-      'assets/images/showcase.jpg',
-      'assets/images/Robenwinning.jpg',
-      'assets/images/doom.jpg',
-      'assets/images/pagod.jpg',
-      'assets/images/robert.jpg',
-      'assets/images/Esme.jpg',
-      'assets/images/isip.jpg',
+      'assets/images/Split1.jpg',
+      'assets/images/Split2.jpg',
+      'assets/images/Split3.jpg',
+      'assets/images/Split4.jpg',
+      'assets/images/Split5.jpg',
+      'assets/images/Split6.jpg',
+      'assets/images/Split7.jpg',
+      'assets/images/Split8.jpg',
+      'assets/images/Split9.jpg',
     ];
 
     return GridView.builder(
